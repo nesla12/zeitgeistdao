@@ -1,4 +1,4 @@
-import { EventEmitter } from 'events';
+import { EventEmitter } from '../../lib/events';
 
 export interface StakingInfo {
   totalStaked: string;

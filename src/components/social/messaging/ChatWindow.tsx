@@ -23,7 +23,7 @@ function ChatWindow({ chatId, onClose }: ChatWindowProps) {
     {
       id: '2',
       sender: 'You',
-      content: 'Yes, I'll be there! What time does it start?',
+      content: "Yes, I'll be there! What time does it start?",
       time: '2:32 PM',
       isSelf: true
     }

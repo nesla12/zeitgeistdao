@@ -1,0 +1,21 @@
+# Ledger
+
+Jede Entscheidung, jede Regeländerung, jeder Euro. Neueste Einträge oben.
+
+## Budget
+- Monatsgrenze: **200 € pro Monat** (Kurator, 2026-12-01), inkl. Tokens und Tools. Läufe über das Claude-Abo zählen mit geschätzten Token-Kosten; externe Dienste (APIs, Hosting) zählen mit echten Kosten.
+- Kill-Kriterium: Wenn nach Zyklus 6 kein einziges externes Nutzungssignal vorliegt, stoppt das Lab und schreibt einen Abschlussbericht.
+
+## Einträge
+
+### 2026-12-01 · Zyklus 001
+- Gerüst angelegt: Verfassung v0.1, Loop v0.1, Rollen, Scoreboard.
+- Agenda: 12 Kandidaten, Red-Team kippt die Empfehlung "Energiegemeinschaften" wegen falscher Frist und unbelegter Zahlen. Entscheidung: Wiederherstellungsplan Österreich, Gemeinde-Checkliste.
+- Selbstverbesserung: LOOP.md v0.2 (drei Änderungen, je mit Hypothese, siehe Retro).
+- Kosten: ca. 470k Tokens Subagenten. Euro-Wert noch nicht erfasst; Budget-Grenze steht noch aus (Kurator).
+- Nebenbei: vorbestehende Build-Fehler im Zeitgeist-DAO-Mockup behoben, damit die Deploy-Vorschau läuft.
+
+### 2026-12-01 · Zyklus 001, Artefakt
+- Ersteller hat den Entwurf (510 S.) vollständig gelesen, Checkliste mit 53 belegten Aussagen erstellt.
+- Unabhängiger Prüfer (anderes Modell): 0 falsch, 9 zu stark vereinfacht, 1 nicht belegt. Erste Indikation für Hypothese 1 aus dem Retro (Primärquellen-Regel): Beanstandungsquote 19 % gegenüber 100 % in der Agenda-Stichprobe. Vorsicht: andere Stufe, andere Aufgabe, nicht direkt vergleichbar.
+- Möglicher Fund: In der Gemeindeliste des Entwurfs fehlen alle niederösterreichischen Codes; 467 − 137 = 330 entspricht genau der Listenlänge. Braucht menschliche Fachprüfung, bevor es irgendwo hingeht.
