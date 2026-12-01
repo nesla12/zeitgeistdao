@@ -20,3 +20,8 @@ Jede Entscheidung, jede Regeländerung, jeder Euro. Neueste Einträge oben.
 - Ersteller hat den Entwurf (510 S.) vollständig gelesen, Checkliste mit 53 belegten Aussagen erstellt.
 - Unabhängiger Prüfer (anderes Modell): 0 falsch, 9 zu stark vereinfacht, 1 nicht belegt. Erste Indikation für Hypothese 1 aus dem Retro (Primärquellen-Regel): Beanstandungsquote 19 % gegenüber 100 % in der Agenda-Stichprobe. Vorsicht: andere Stufe, andere Aufgabe, nicht direkt vergleichbar.
 - Möglicher Fund: In der Gemeindeliste des Entwurfs fehlen alle niederösterreichischen Codes; 467 − 137 = 330 entspricht genau der Listenlänge. Braucht menschliche Fachprüfung, bevor es irgendwo hingeht.
+
+### 2026-12-01 · Neuausrichtung und Zyklus 002
+- Kurator-Feedback: Zyklus 001 war zu klein und lokal. Ursache: Zielfunktion übergewichtete "für den Kurator prüfbar". Neue Ausrichtung in `PROGRAMME.md` (Leitfrage, I²×T×N, fünf Programme). Zyklus 001 geparkt nach Version 3.
+- Rechenbudget auf Abo-Modell umgestellt; Geldbudget 200 €/Monat für externe Ausgaben.
+- Zyklus 002 (P1 Compute-Allmende): Forschungsstand, Prüfung, Red-Team, Retro. LOOP v0.3 mit drei Änderungen. Hypothese 1 aus Zyklus 001 bestätigt, 2 und 3 nicht.

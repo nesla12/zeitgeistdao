@@ -2,9 +2,11 @@
 
 | Schritt | Stand |
 |---|---|
-| Forschungsstand + offene Probleme (Ersteller) | erledigt (`p1-stand-der-forschung.md`, Entwurf, ca. 6.200 Wörter, 12 offene Probleme) |
-| Prüfung (Stichprobe tragender Aussagen) | in Arbeit |
-| Red-Team (inkl. Interessenkonflikt: Ersteller ist ein Anthropic-Modell; Abschnitt 1.4 und Familie B) | in Arbeit |
-| Kreuzprüfung durch andere Modellfamilie (GPT via ChatGPT-Abo/Codex) | offen, Einrichtung durch Kurator nötig |
-| Lückencheck (≥ 3 bestehende Anbieter) | offen |
-| Entscheidung Zyklus 003 (Vorschlag: OP2+OP3 als agentenbasierte Simulation) | offen |
+| Forschungsstand + offene Probleme (Ersteller) | erledigt, Entwurf v1 |
+| Prüfung | erledigt (`pruefung.md`): 17/22 belegt, 0 falsch |
+| Red-Team | erledigt (`red-team.md`): Gegenpositionen fehlen, OP1/OP3 teils gelöst, Asymmetrie Anthropic/OpenAI |
+| Retro Teil 1 + LOOP v0.3 | erledigt (`retro.md`) |
+| **Version 2 (Ersteller):** Befunde aus Prüfung und Red-Team einarbeiten; Abschnitt "Stärkste Gegenpositionen"; Neuheits- und Lösungscheck für alle 12 offenen Probleme; Lückencheck inkl. Bürgerhaushalt-Literatur; Abschnitt 1.4 symmetrisch mit Drittquellen, markiert "nicht kreuzgeprüft"; OP-Liste neu ranken | **nächster Schritt** |
+| Verfassungswächter | offen |
+| Kreuzprüfung durch andere Modellfamilie | offen (Einrichtung durch Kurator) |
+| Entscheidung Zyklus 003 | offen. Arbeitshypothese nach Red-Team: Entscheidungsmodell zu OP5 (Wirkungsmessung) + OP7 (Inzidenz einer Abgabe); Simulator nur als Erweiterung von COCM/Yu et al. |
