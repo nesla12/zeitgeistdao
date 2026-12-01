@@ -10,11 +10,14 @@ Rekursiv heißt hier: Das Lab arbeitet an den Mechanismen, mit denen Gesellschaf
 
 ## Neue Bewertung von Fragen
 - **Wichtigkeit zählt doppelt:** Score = I² × T × N.
-- **T (Lösbarkeit) heißt:** Können KI-Agententeams hier echten Erkenntnisfortschritt erzeugen (Synthese, Mechanismus-Design, Modellierung, Formalisierung)? Nicht: Kann der Kurator es selbst prüfen.
+- **T (Lösbarkeit) heißt:** Können KI-Agententeams hier echten Erkenntnisfortschritt erzeugen (Synthese, Mechanismus-Design, Modellierung, Formalisierung)? Fachgebiet, Interessen und Verfügbarkeit des Kurators spielen keine Rolle.
 - **Prüfung an der Grenze des Wissens** erfolgt durch Modelle verschiedener Familien im Streitgespräch, durch reproduzierbare Modelle/Simulationen und durch gezielte Begutachtung externer Fachleute, nicht durch den Kurator allein.
 - Lokale, operative Fragen sind erlaubt, aber nur als Testfall eines Programms.
 
-## Programme
+## Programme (Startsatz, vom Lab revidierbar)
+
+Die folgenden Programme sind ein Startpunkt, kein Auftrag. Der Agenda-Rat leitet die Agenda aus ersten Prinzipien neu her und darf Programme ersetzen, zusammenlegen oder neue gründen, auch zu Geldsystem, politischen Institutionen, Wirtschaftsordnung, Medien und Plattformen. Ideen des Kurators haben keinen Vorrang.
+
 | # | Programm | Kernfrage |
 |---|---|---|
 | P1 | **Compute-Allmende** | Wie lassen sich die Erträge und die Rechenkapazität fortgeschrittener KI so organisieren, dass ein Teil systematisch in Gemeingüter und gesellschaftliche Lernfähigkeit fließt? (Weiterentwicklung der Zeitgeist-DAO-Idee) |

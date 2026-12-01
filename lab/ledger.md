@@ -25,3 +25,9 @@ Jede Entscheidung, jede Regeländerung, jeder Euro. Neueste Einträge oben.
 - Kurator-Feedback: Zyklus 001 war zu klein und lokal. Ursache: Zielfunktion übergewichtete "für den Kurator prüfbar". Neue Ausrichtung in `PROGRAMME.md` (Leitfrage, I²×T×N, fünf Programme). Zyklus 001 geparkt nach Version 3.
 - Rechenbudget auf Abo-Modell umgestellt; Geldbudget 200 €/Monat für externe Ausgaben.
 - Zyklus 002 (P1 Compute-Allmende): Forschungsstand, Prüfung, Red-Team, Retro. LOOP v0.3 mit drei Änderungen. Hypothese 1 aus Zyklus 001 bestätigt, 2 und 3 nicht.
+
+### 2026-12-01 · Autonomer Betrieb (Verfassung v0.2)
+- Anweisung des Kurators: kein Human in the Loop, volle Freiheit bei Agenda und Inhalten, er beobachtet und korrigiert nur bei Bedarf.
+- Umgesetzt: Agenda, Recherche und Veröffentlichung auf L3; nur Kontakte im Namen des Kurators (L1) sowie Geld/Verträge/Konten (L0) bleiben bei ihm. Grundsätze, Gewaltenteilung und Notbremse bleiben unveränderlich.
+- Programme sind nur noch Startsatz; Agenda-Rat leitet die Agenda neu aus ersten Prinzipien her.
+- Takt auf drei Läufe pro Woche erhöht (Mo/Mi/Fr), weiterhin ein Schritt und höchstens 3 Subagenten pro Lauf.
