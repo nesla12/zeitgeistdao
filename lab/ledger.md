@@ -3,7 +3,7 @@
 Jede Entscheidung, jede Regeländerung, jeder Euro. Neueste Einträge oben.
 
 ## Budget
-- Monatsgrenze: vom Kurator festzulegen (Vorschlag: 300 € inkl. Tokens und Tools für die ersten 3 Monate)
+- Monatsgrenze: **200 € pro Monat** (Kurator, 2026-12-01), inkl. Tokens und Tools. Läufe über das Claude-Abo zählen mit geschätzten Token-Kosten; externe Dienste (APIs, Hosting) zählen mit echten Kosten.
 - Kill-Kriterium: Wenn nach Zyklus 6 kein einziges externes Nutzungssignal vorliegt, stoppt das Lab und schreibt einen Abschlussbericht.
 
 ## Einträge
