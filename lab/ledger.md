@@ -3,7 +3,8 @@
 Jede Entscheidung, jede Regeländerung, jeder Euro. Neueste Einträge oben.
 
 ## Budget
-- Monatsgrenze: **200 € pro Monat** (Kurator, 2026-12-01), inkl. Tokens und Tools. Läufe über das Claude-Abo zählen mit geschätzten Token-Kosten; externe Dienste (APIs, Hosting) zählen mit echten Kosten.
+- Rechenbudget: **über Abos (Claude, später evtl. ChatGPT), nicht über API-Abrechnung** (Kurator, 2026-12-01). Grenzen sind das 5-Stunden-Fenster und das Wochenlimit des Abos. Regeln: höchstens 3 Subagenten pro Lauf, ein Loop-Schritt pro Lauf, Läufe außerhalb der Arbeitszeiten des Kurators; ist ein Limit erreicht, bricht der Lauf sauber ab und setzt beim nächsten fort. Ledger erfasst geschätzte Tokens pro Lauf.
+- Geldbudget: **200 € pro Monat** (Kurator, 2026-12-01) für echte Ausgaben außerhalb der Abos (Dienste, Hosting, Domains).
 - Kill-Kriterium: Wenn nach Zyklus 6 kein einziges externes Nutzungssignal vorliegt, stoppt das Lab und schreibt einen Abschlussbericht.
 
 ## Einträge

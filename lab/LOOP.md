@@ -7,7 +7,7 @@ Dieses Dokument ist das Programm, das jeder Zyklus ausführt. Ein Zyklus wird vo
 ## 0. Vorprüfung
 1. Existiert `STOP` mit Inhalt? Dann nichts tun außer einem Ledger-Eintrag "gestoppt".
 2. `CONSTITUTION.md`, dieses Dokument, `metrics/scoreboard.md`, `ledger.md` und das letzte Retro lesen.
-3. Budget prüfen: Grenze steht in `ledger.md` (Abschnitt Budget). Überschritten → stoppen.
+3. Budget prüfen: Regeln in `ledger.md` (Abschnitt Budget). Rechenarbeit läuft über Abos: höchstens 3 Subagenten pro Lauf, genau ein Schritt pro Lauf. Meldet das Abo ein Limit, Zwischenstand committen und stoppen.
 
 ## 1. Signale einsammeln (Meta)
 - Was ist seit dem letzten Zyklus passiert? Antworten auf Kontakte, Korrekturen von Fachleuten, Nutzung von Artefakten, Kommentare im Repo/PR, Notizen des Kurators in `inbox.md`.
