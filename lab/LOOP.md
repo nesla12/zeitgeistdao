@@ -1,4 +1,6 @@
-# Loop-Protokoll (v0.2)
+# Loop-Protokoll (v0.3)
+
+Änderungen gegenüber v0.2: siehe `cycles/002/retro.md` (Gegenpositionen Pflicht, Neuheits- und Lösungscheck, Interessenkonflikt-Regel).
 
 Änderungen gegenüber v0.1: siehe `cycles/001/retro.md` (Primärquellen-Regel, Pflicht-Lückencheck, offene Bewertung von Polarisierung und Zeitfenster).
 
@@ -7,7 +9,7 @@ Dieses Dokument ist das Programm, das jeder Zyklus ausführt. Ein Zyklus wird vo
 ## 0. Vorprüfung
 1. Existiert `STOP` mit Inhalt? Dann nichts tun außer einem Ledger-Eintrag "gestoppt".
 2. `CONSTITUTION.md`, dieses Dokument, `metrics/scoreboard.md`, `ledger.md` und das letzte Retro lesen.
-3. Budget prüfen: Grenze steht in `ledger.md` (Abschnitt Budget). Überschritten → stoppen.
+3. Budget prüfen: Regeln in `ledger.md` (Abschnitt Budget). Rechenarbeit läuft über Abos: höchstens 3 Subagenten pro Lauf, genau ein Schritt pro Lauf. Meldet das Abo ein Limit, Zwischenstand committen und stoppen.
 
 ## 1. Signale einsammeln (Meta)
 - Was ist seit dem letzten Zyklus passiert? Antworten auf Kontakte, Korrekturen von Fachleuten, Nutzung von Artefakten, Kommentare im Repo/PR, Notizen des Kurators in `inbox.md`.
@@ -25,7 +27,7 @@ Dieses Dokument ist das Programm, das jeder Zyklus ausführt. Ein Zyklus wird vo
 Für die oberste offene Frage in `agenda.md` ein Artefakt erzeugen, das in einem Zyklus fertig wird:
 0. **Lückencheck (Ersteller):** Was gibt es zu dieser Frage schon für genau dieses Publikum? Das Artefakt füllt nur die verbleibende Lücke.
 1. **Recherche (Ersteller):** Belege sammeln, jede Aussage mit URL und Zitat, Quellenstufe [V]/[S]/[A].
-2. **Synthese (Ersteller):** Was ist Konsens, was umstritten, wie groß sind Effekte, was heißt es praktisch.
+2. **Synthese (Ersteller):** Was ist Konsens, was umstritten, wie groß sind Effekte, was heißt es praktisch. Pflichtabschnitt "Stärkste Gegenpositionen" (mind. drei Denkschulen, die die Grundannahme bestreiten). Für jedes als offen oder neu bezeichnete Problem: Neuheits- und Lösungscheck (mind. 2 gezielte Suchen), Ergebnis im Text. Behandelt das Artefakt die Organisation hinter dem Ersteller-Modell, prüft diesen Teil ein Modell einer anderen Familie; bis dahin Markierung "nicht kreuzgeprüft".
 3. **Übersetzung (Ersteller):** Fassung in einfacher Sprache mit einer tragenden Analogie.
 4. **Prüfung (Prüfer, frischer Kontext):** Jede Aussage der einfachen Fassung gegen die Quellen. Ausgabe: Liste bestanden / beanstandet. Beanstandetes wird korrigiert oder gestrichen, dann erneut geprüft.
 5. **Red-Team:** Was ist irreführend, einseitig, schädlich, wenn es falsch verstanden wird?
@@ -47,4 +49,5 @@ Für die oberste offene Frage in `agenda.md` ein Artefakt erzeugen, das in einem
 - Ledger-Eintrag.
 
 ## 7. Abgabe
-- Commit auf den Arbeitszweig, Draft-PR aktualisieren. Der PR ist die Stelle, an der der Kurator freigibt, kommentiert und versendet.
+- Commit auf den Arbeitszweig, PR aktualisieren.
+- **Selbst-Merge (seit 2026-12-02 auf Anweisung des Kurators):** Am Ende jedes Laufs wird der PR in `main` gemergt, wenn die Checks grün sind und kein Konflikt besteht. Inhalte, die noch nicht von allen drei Prüfinstanzen freigegeben sind, bleiben im Repo als "Entwurf" bzw. "gestoppt" markiert; Merge heißt nicht Freigabe. Der nächste Lauf setzt den Zweig neu auf `main` auf.
