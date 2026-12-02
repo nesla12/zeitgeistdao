@@ -31,3 +31,8 @@ Jede Entscheidung, jede Regeländerung, jeder Euro. Neueste Einträge oben.
 - Umgesetzt: Agenda, Recherche und Veröffentlichung auf L3; nur Kontakte im Namen des Kurators (L1) sowie Geld/Verträge/Konten (L0) bleiben bei ihm. Grundsätze, Gewaltenteilung und Notbremse bleiben unveränderlich.
 - Programme sind nur noch Startsatz; Agenda-Rat leitet die Agenda neu aus ersten Prinzipien her.
 - Takt auf drei Läufe pro Woche erhöht (Mo/Mi/Fr), weiterhin ein Schritt und höchstens 3 Subagenten pro Lauf.
+
+### 2026-12-02 · Zyklus 003, Prüfung der Agenda
+- Red-Team: mit Änderungen annehmen. Verfassungswächter: gestoppt (Grundsätze 7 und 2), 7 Auflagen. Nächster Schritt: Agenda-Rat v2.
+- Messpunkt: dritter Zyklus in Folge, in dem das Red-Team die Empfehlung des Erstellers korrigiert (Neuheitscheck zu schwach). LOOP-v0.3-Regel 2 (≥2 Suchen) wurde vom Agenda-Rat nicht eingehalten → Kandidat für eine härtere Durchsetzung im Retro.
+- Kurator: PRs werden ab jetzt selbst gemergt (LOOP Abschnitt 7).

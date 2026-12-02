@@ -49,4 +49,5 @@ Für die oberste offene Frage in `agenda.md` ein Artefakt erzeugen, das in einem
 - Ledger-Eintrag.
 
 ## 7. Abgabe
-- Commit auf den Arbeitszweig, Draft-PR aktualisieren. Der PR ist die Stelle, an der der Kurator freigibt, kommentiert und versendet.
+- Commit auf den Arbeitszweig, PR aktualisieren.
+- **Selbst-Merge (seit 2026-12-02 auf Anweisung des Kurators):** Am Ende jedes Laufs wird der PR in `main` gemergt, wenn die Checks grün sind und kein Konflikt besteht. Inhalte, die noch nicht von allen drei Prüfinstanzen freigegeben sind, bleiben im Repo als "Entwurf" bzw. "gestoppt" markiert; Merge heißt nicht Freigabe. Der nächste Lauf setzt den Zweig neu auf `main` auf.
